@@ -1,5 +1,7 @@
+---@module 'lazy'
+
 return {
-  { "pearagit/lphysfs", dev = true, dir = "~/dev/projects/lphysfs" },
+  ---@type LazyPluginSpec
   {
     "pearagit/physfs.nvim",
     opts = {},
