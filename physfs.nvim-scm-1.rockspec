@@ -7,7 +7,7 @@ source = {
 }
 description = {
   homepage = "https://github.com/pearagit/physfs.nvim",
-  license = "No License",
+  license = "Lua License",
   summary = "PhysicsFS bindings for Lua",
   detailed = "C bindings to Lua for PhysicsFS, a library to provide abstract access to various archives. See the github page for more information.",
 }
